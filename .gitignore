@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Working directories created by the skill (user-side)
+_citation_audit/
+reports/
+sections/
+*.tmp.md
+*.swp
+.DS_Store
+Thumbs.db
